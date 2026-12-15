@@ -14,5 +14,6 @@ i larp girls last tour
 
 - [github.com/riverwth](https://github.com/riverwth)
 - [github.com/QuadraHQ](https://github.com/QuadraHQ/)
-
+- [github.com/jacerssite](https://github.com/jacerssite)
+- [riverwth.lol](https://riverwth.lol)
 it is quiet out here. keep going, slowly.
